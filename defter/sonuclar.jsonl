@@ -752,3 +752,12 @@
 {"closing_odds": 1.69, "clv": 0.0, "id": "d7014e5d-72ba-467c-88ff-34f9bffd0417", "profit": -1.0, "result_value": "0-3", "settled_at": "2026-12-04T06:55:41+00:00", "settlement_note": null, "status": "kaybetti", "tablo": "predictions"}
 {"closing_odds": 1.89, "clv": 0.0, "id": "d370f8b8-bdb4-429e-a6a6-0888fc522ea7", "profit": 0.89, "result_value": "1-1", "settled_at": "2026-12-04T06:55:41+00:00", "settlement_note": null, "status": "kazandi", "tablo": "predictions"}
 {"id": "673469bf-0290-4a46-a07e-1aa4c3fb978a", "profit": -1.0, "settled_at": "2026-12-04T06:55:41+00:00", "settlement_note": null, "status": "kaybetti", "tablo": "coupons"}
+{"closing_odds": null, "clv": null, "id": "33e545c8-24bc-46a9-b070-c6d8694e4c32", "profit": null, "result_value": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "predictions"}
+{"closing_odds": null, "clv": null, "id": "3c323533-df88-43d4-8468-7c4aa0b7aa46", "profit": null, "result_value": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "predictions"}
+{"closing_odds": null, "clv": null, "id": "d9ef953f-d30f-4e2c-a8e2-0e0df31056eb", "profit": null, "result_value": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "predictions"}
+{"closing_odds": null, "clv": null, "id": "77957161-5342-4d3a-8913-20836b465395", "profit": null, "result_value": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "predictions"}
+{"closing_odds": null, "clv": null, "id": "9df150de-e2bc-489e-8487-fadd79560ba1", "profit": null, "result_value": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "predictions"}
+{"closing_odds": null, "clv": null, "id": "d2ae16ff-8d29-4676-a757-863315df2eba", "profit": null, "result_value": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "predictions"}
+{"closing_odds": null, "clv": null, "id": "4ff43685-cc84-4e27-b9bc-e22229488ccb", "profit": null, "result_value": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "predictions"}
+{"id": "85f0db92-99d2-4fce-bc75-6eb702c17583", "profit": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "coupons"}
+{"id": "15565dfe-9006-4ad6-9bdf-b123037eaa86", "profit": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "coupons"}
