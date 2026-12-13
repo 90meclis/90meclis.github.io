@@ -1,8 +1,8 @@
 {
  "aciklama": "90 Meclis Kanıt Mührü — her satır: sha256(önceki_mühür + sha256(kanonik kayıt)). Kök, zincirin son mührüdür.",
- "olusturuldu": "2026-12-13T03:08:17+00:00",
- "kayit": 624,
- "kok": "8593eaf06d26d542aa49a85f16b768a717fcd75979677a04db350ede9ef9ec6c",
+ "olusturuldu": "2026-12-13T17:59:11+00:00",
+ "kayit": 638,
+ "kok": "0cb3da1d07da67ea2224d630cebc091b623d2ab705028ff3e5523db11adc3dd4",
  "muhurler": [
   {
    "seq": 1,
@@ -4995,6 +4995,118 @@
    "icerik_sha256": "683512cbd688808149cc3c71f177e2b0ba6cb62f92fde910e894a9b6ff3691ab",
    "sha256": "8593eaf06d26d542aa49a85f16b768a717fcd75979677a04db350ede9ef9ec6c",
    "muhurlendi_at": "2026-12-13T03:06:10+00:00"
+  },
+  {
+   "seq": 625,
+   "ref_table": "coupons",
+   "ref_id": "1967f1ab-5756-4508-a61a-c6136d0fed0d",
+   "icerik_sha256": "ead05ae935ae6f406016ca39c1b8ade7b85823b9f50976c66ffeb5664775241c",
+   "sha256": "f6769ad9ba9b57ba02895308f3903e49d87dad889be7a5009be7ba5e7b3b98b0",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 626,
+   "ref_table": "coupons",
+   "ref_id": "48555dbc-50ab-4c7c-a647-8efb1e1e0b02",
+   "icerik_sha256": "069eecf57cc6f0f4db29c74daf8cf8e2e3fbb3f35bf362e47ab09eee1ab25e04",
+   "sha256": "7929c9f812142855369f8b0bb8ee95537b81bc7424f97692ccddda47ff2ae052",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 627,
+   "ref_table": "predictions",
+   "ref_id": "ee6b98c3-0f5b-4ec5-94e7-6b62e8f65e83",
+   "icerik_sha256": "3e6c0bb1dc21faad21e78bae3cfd31d5a963a5479d71a8ec5e951462b5df4b23",
+   "sha256": "289f7b9a2be45ac2638222014ba49f486b90d981cec79a00ea0c86eb154db555",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 628,
+   "ref_table": "predictions",
+   "ref_id": "2c1ee0d8-0b0c-4c70-9d9c-793b4d335994",
+   "icerik_sha256": "8736d13731692f60497b06c72c2cf7c32b1abf16fc0040d546cddd9c647440c8",
+   "sha256": "dfa1ae836ef82f0f1cb570966f70bda702c7fb3c8d3172e9d529c1810c4bba99",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 629,
+   "ref_table": "predictions",
+   "ref_id": "58501908-1833-4104-9831-e3bdbaa7dc02",
+   "icerik_sha256": "53214ac576f3f68265a62010467826a94ce771d0ca7d8d1439426ed9caa14d55",
+   "sha256": "a57a8f04b9184e5fe40b037c192be9afcae90fc029414f589aa8d722ed912ed6",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 630,
+   "ref_table": "predictions",
+   "ref_id": "99c38c52-7a47-4cc1-abcd-2c5b769ebb08",
+   "icerik_sha256": "3b71472cdaa91b9abe420dba6b18067e773dfc6cb2a90338855aa4ca89794193",
+   "sha256": "b6b14028b402cf46b9a531122e19a301a94ac1566c9ff09231be5247a400318f",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 631,
+   "ref_table": "predictions",
+   "ref_id": "55fb3ac5-125e-4466-8135-da49111ef0b9",
+   "icerik_sha256": "313a7f9a8a2b9ff803ce736e6165f61d0bf0544989a37d579ee94ed2c8d78de4",
+   "sha256": "ffef092c445be11bf6981c3d9db005c184091381d93193a31940d726edbe86dc",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 632,
+   "ref_table": "predictions",
+   "ref_id": "11c70705-1889-4502-aeda-825c46b65e3d",
+   "icerik_sha256": "e7b36272076e7d4d00c8fc9c65d8211da3143bcf6353ed17b51b7507a5323eee",
+   "sha256": "f1ecc5b1639d25ce7a00cd53622e7b3625b0eb7b2c5e88656512b25739524245",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 633,
+   "ref_table": "predictions",
+   "ref_id": "3912a083-169a-4ad9-8f7b-1fbb95c2a8f8",
+   "icerik_sha256": "839979a8f524feccc87554fe50639f0b13196960eea40549577e6a071a65101b",
+   "sha256": "9f168aaedc2e35868f06b3cc42d7bb1c1102ca9bb5e746335ef5ad204e652211",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 634,
+   "ref_table": "predictions",
+   "ref_id": "f06e112c-b717-4f72-988d-f132238dd265",
+   "icerik_sha256": "ed02970dab5e5d36a50a5b6e74e5dc8189a622e5c03760222da906ec52a56ece",
+   "sha256": "23b150ba9d9eafd1dcf0124162af63936b685ec9c3df67c95705ae90ff883376",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 635,
+   "ref_table": "predictions",
+   "ref_id": "1761568a-94f6-4cf7-8b08-0462c994786e",
+   "icerik_sha256": "45f61d757962b78075c63bfb23604621cacbf3a42caa50e6e60ed3841f1cc79a",
+   "sha256": "49c718c8aa4d6b2d69fb73d7a25014be49534414de11411f12b2128b7251d71a",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 636,
+   "ref_table": "predictions",
+   "ref_id": "9f9ba2e3-7af3-4b1c-882b-b6322530f39a",
+   "icerik_sha256": "6a6188c182b96326662bdcc45403317d18e863e9f8db68b666ae04048553f613",
+   "sha256": "3eb9514ca24e5ed4d5bbe84022bc43d735fb6e66d56e41d9edb843d2c3977660",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 637,
+   "ref_table": "predictions",
+   "ref_id": "3826c6ad-5df7-489a-a364-c67afdd23c51",
+   "icerik_sha256": "4219d29b214ec5dced7acaca458fb52dd941858fc4d9d326c968f64a51ceb5ce",
+   "sha256": "82e84e1cf0229b486ecd45a9ca4077c895a6fc19d576b9954e15f15028d7ebfc",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
+  },
+  {
+   "seq": 638,
+   "ref_table": "predictions",
+   "ref_id": "f331ebea-9ed5-4888-bd3d-81442237bc42",
+   "icerik_sha256": "d4dcacd4b99bc8c3fd2d040c352da1e269943c8f4bf1b405dd42c0a4d06c774a",
+   "sha256": "0cb3da1d07da67ea2224d630cebc091b623d2ab705028ff3e5523db11adc3dd4",
+   "muhurlendi_at": "2026-12-13T17:57:03+00:00"
   }
  ]
 }
