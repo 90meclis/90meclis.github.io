@@ -948,3 +948,11 @@
 {"id": "b58549bd-3f37-4256-905a-372909be47a8", "profit": 1.4644, "settled_at": "2026-12-13T22:23:01+00:00", "settlement_note": "etkin oran 2.464", "status": "kazandi", "tablo": "coupons"}
 {"id": "31fb0154-d93e-4e86-b74a-f6e86fc0a29e", "profit": -1.0, "settled_at": "2026-12-13T22:23:01+00:00", "settlement_note": null, "status": "kaybetti", "tablo": "coupons"}
 {"id": "48555dbc-50ab-4c7c-a647-8efb1e1e0b02", "profit": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "coupons"}
+{"closing_odds": 1.52, "clv": 0.0, "id": "aafef1cb-dae2-4872-9169-0b45ef92cc94", "profit": -1.0, "result_value": "3-0", "settled_at": "2026-12-14T10:18:55+00:00", "settlement_note": null, "status": "kaybetti", "tablo": "predictions"}
+{"closing_odds": 1.45, "clv": 0.0621, "id": "052d022b-2707-4fb7-a952-0b962aab0989", "profit": -1.0, "result_value": "0-2", "settled_at": "2026-12-14T10:18:55+00:00", "settlement_note": null, "status": "kaybetti", "tablo": "predictions"}
+{"closing_odds": 1.54, "clv": -0.013, "id": "ab7589d5-fd00-4ae7-a408-87a72fa06267", "profit": 0.52, "result_value": "3-0", "settled_at": "2026-12-14T10:18:55+00:00", "settlement_note": null, "status": "kazandi", "tablo": "predictions"}
+{"closing_odds": 1.58, "clv": 0.0, "id": "58501908-1833-4104-9831-e3bdbaa7dc02", "profit": 0.58, "result_value": "0-2", "settled_at": "2026-12-14T10:18:55+00:00", "settlement_note": null, "status": "kazandi", "tablo": "predictions"}
+{"closing_odds": 1.61, "clv": 0.0, "id": "99c38c52-7a47-4cc1-abcd-2c5b769ebb08", "profit": -1.0, "result_value": "0-3", "settled_at": "2026-12-14T10:18:55+00:00", "settlement_note": null, "status": "kaybetti", "tablo": "predictions"}
+{"closing_odds": 1.59, "clv": 0.0, "id": "f06e112c-b717-4f72-988d-f132238dd265", "profit": 0.59, "result_value": "0-1", "settled_at": "2026-12-14T10:18:55+00:00", "settlement_note": null, "status": "kazandi", "tablo": "predictions"}
+{"closing_odds": 1.61, "clv": 0.0, "id": "1761568a-94f6-4cf7-8b08-0462c994786e", "profit": 0.61, "result_value": "1-2", "settled_at": "2026-12-14T10:18:55+00:00", "settlement_note": null, "status": "kazandi", "tablo": "predictions"}
+{"id": "48555dbc-50ab-4c7c-a647-8efb1e1e0b02", "profit": -1.0, "settled_at": "2026-12-14T10:18:55+00:00", "settlement_note": null, "status": "kaybetti", "tablo": "coupons"}
