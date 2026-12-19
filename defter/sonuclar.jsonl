@@ -1044,3 +1044,7 @@
 {"closing_odds": 1.51, "clv": 0.0728, "id": "4e3c4f2d-f333-45e9-8202-377f282e1164", "profit": -1.0, "result_value": "4-3", "settled_at": "2026-12-18T23:58:45+00:00", "settlement_note": null, "status": "kaybetti", "tablo": "predictions"}
 {"id": "c02b5bb5-081f-458f-90ed-ff6889d3fe1b", "profit": -1.0, "settled_at": "2026-12-18T23:58:45+00:00", "settlement_note": null, "status": "kaybetti", "tablo": "coupons"}
 {"id": "53bde1f9-e1e8-4933-a606-570dce801adb", "profit": -1.0, "settled_at": "2026-12-18T23:58:45+00:00", "settlement_note": null, "status": "kaybetti", "tablo": "coupons"}
+{"closing_odds": 1.5, "clv": 0.0, "id": "040b2ebe-257c-4b78-afd6-c4183a738589", "profit": 0.5, "result_value": "1-0", "settled_at": "2026-12-19T06:10:51+00:00", "settlement_note": null, "status": "kazandi", "tablo": "predictions"}
+{"closing_odds": null, "clv": null, "id": "b6110e55-69e7-438d-a1f4-9c206e1fcc12", "profit": null, "result_value": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "predictions"}
+{"id": "97357bba-70e9-4e54-bc87-0f9fffdb7dc5", "profit": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "coupons"}
+{"id": "ffda8de3-d77b-4bad-8d5f-fa8cf91f13c0", "profit": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "coupons"}
