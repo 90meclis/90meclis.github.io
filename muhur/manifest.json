@@ -1,8 +1,8 @@
 {
  "aciklama": "90 Meclis Kanıt Mührü — her satır: sha256(önceki_mühür + sha256(kanonik kayıt)). Kök, zincirin son mührüdür.",
- "olusturuldu": "2026-12-21T19:07:25+00:00",
- "kayit": 739,
- "kok": "6708bf4847a68e89a38bb3a1adefeb4b349f81e7fbc443f113059a6b41028044",
+ "olusturuldu": "2026-12-22T09:05:10+00:00",
+ "kayit": 740,
+ "kok": "f2e4150ed401b86ed985a18e5901da559e22cfd176c5c20a8b02659e904500af",
  "muhurler": [
   {
    "seq": 1,
@@ -5915,6 +5915,14 @@
    "icerik_sha256": "3839682c8756d1f882c6a1d1bacd231364f4eb89379683a1bd6aa0790c61f7d5",
    "sha256": "6708bf4847a68e89a38bb3a1adefeb4b349f81e7fbc443f113059a6b41028044",
    "muhurlendi_at": "2026-12-21T19:04:28+00:00"
+  },
+  {
+   "seq": 740,
+   "ref_table": "predictions",
+   "ref_id": "555bd492-a2a6-45ae-a1c4-9a3cb7f75757",
+   "icerik_sha256": "a34526428ee9e40efe0bab92e6404903518d5c077a3ad6b67002fdefc994b4bf",
+   "sha256": "f2e4150ed401b86ed985a18e5901da559e22cfd176c5c20a8b02659e904500af",
+   "muhurlendi_at": "2026-12-22T09:01:06+00:00"
   }
  ]
 }
