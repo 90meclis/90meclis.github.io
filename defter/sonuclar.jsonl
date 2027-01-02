@@ -1280,3 +1280,6 @@
 {"closing_odds": 1.66, "clv": 0.0151, "id": "db1bc49f-0007-41eb-b256-4c0d80e0b14f", "profit": 0.685, "result_value": "1-1", "settled_at": "2027-01-01T16:58:56+00:00", "settlement_note": null, "status": "kazandi", "tablo": "predictions"}
 {"id": "73bba139-0f14-4a90-a34d-5c05ebdd5189", "profit": 2.4771, "settled_at": "2027-01-01T16:58:56+00:00", "settlement_note": "etkin oran 3.477", "status": "kazandi", "tablo": "coupons"}
 {"id": "b1c10ac1-7cc5-4d72-a27b-7f27965469c4", "profit": null, "settled_at": null, "settlement_note": null, "status": "basladi", "tablo": "coupons"}
+{"closing_odds": 1.79, "clv": 0.0067, "id": "b2f7b0bc-57ab-4eb5-a1a6-f7d3243000d0", "profit": 0.802, "result_value": "3-1", "settled_at": "2027-01-02T00:19:45+00:00", "settlement_note": null, "status": "kazandi", "tablo": "predictions"}
+{"closing_odds": 1.74, "clv": 0.0017, "id": "5ecc4208-d92f-487a-ad50-7c37674b7e50", "profit": 0.743, "result_value": "2-1", "settled_at": "2027-01-02T00:19:45+00:00", "settlement_note": null, "status": "kazandi", "tablo": "predictions"}
+{"id": "b1c10ac1-7cc5-4d72-a27b-7f27965469c4", "profit": 1.8832, "settled_at": "2027-01-02T00:19:45+00:00", "settlement_note": "etkin oran 2.883", "status": "kazandi", "tablo": "coupons"}
